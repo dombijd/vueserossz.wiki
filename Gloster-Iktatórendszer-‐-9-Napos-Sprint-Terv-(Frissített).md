@@ -32,7 +32,8 @@
 
 ## 📅 NAP 1-2: Párhuzamos Alapok (Backend Auth + Document Core)
 
-### Backend Dev 1: Document Core (1.5 nap)
+### DONE: Backend Dev 1: Document Core (1.5 nap)
+
 ```csharp
 ✅ Login már kész
 □ Document entitás + migráció (teljes séma):
@@ -65,7 +66,7 @@
   - Include all relations
 ```
 
-### Backend Dev 2: Auth + Master Data (1.5 nap)
+### IN PROGRESS: Backend Dev 2: Auth + Master Data (1.5 nap) 
 ```csharp
 ✅ JWT authentication működik
 □ User service bővítés:
