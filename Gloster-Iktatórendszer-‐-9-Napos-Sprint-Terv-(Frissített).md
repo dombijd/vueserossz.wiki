@@ -66,7 +66,7 @@
   - Include all relations
 ```
 
-### IN PROGRESS: Backend Dev 2: Auth + Master Data (1.5 nap) 
+### DONE: Backend Dev 2: Auth + Master Data (1.5 nap) 
 ```csharp
 ✅ JWT authentication működik
 □ User service bővítés:
