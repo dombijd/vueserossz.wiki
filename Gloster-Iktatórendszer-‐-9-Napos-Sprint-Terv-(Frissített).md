@@ -129,7 +129,7 @@
 
 ## 📅 NAP 3-4: Számla Feltöltés + SharePoint + UI
 
-### Backend Dev 1: SharePoint Integráció (1.5 nap)
+### DONE: Backend Dev 1: SharePoint Integráció (1.5 nap)
 ```csharp
 □ SharePoint client setup:
   - Microsoft.Graph vagy SharePointPnP library
@@ -162,7 +162,7 @@
   - Comment entitás: DocumentId, UserId, Text, CreatedAt
 ```
 
-### Backend Dev 2: Dataxo Integráció (1.5 nap)
+### DONE: Backend Dev 2: Dataxo Integráció (1.5 nap)
 ```csharp
 □ Dataxo API client setup:
   - Base URL, API key konfiguráció
@@ -233,7 +233,7 @@
 
 ## 📅 NAP 5-6: Számla Karton + BC Integráció + Dataxo UI
 
-### Backend Dev 1: Workflow Engine (1.5 nap)
+### DONE: Backend Dev 1: Workflow Engine (1.5 nap)
 ```csharp
 □ WorkflowStatus enum bővítés:
   Draft, PendingApproval, ElevatedApproval, Accountant, Done, Rejected
@@ -264,7 +264,7 @@
   - Approver group, Elevated Approver group, Accountant group
 ```
 
-### Backend Dev 2: Business Central Integráció (1.5 nap)
+### DONE: Backend Dev 2: Business Central Integráció (1.5 nap)
 ```csharp
 □ BC API client setup:
   - Base URL, authentication (OAuth vagy API key)
