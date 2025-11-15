@@ -233,7 +233,7 @@
 
 ## 📅 NAP 5-6: Számla Karton + BC Integráció + Dataxo UI
 
-### DONE: Backend Dev 1: Workflow Engine (1.5 nap)
+### IN PROGRESS: Backend Dev 1: Workflow Engine (1.5 nap)
 ```csharp
 □ WorkflowStatus enum bővítés:
   Draft, PendingApproval, ElevatedApproval, Accountant, Done, Rejected
@@ -378,7 +378,7 @@
 
 ## 📅 NAP 7-8: Workflow Végigjárás + Szállító/Cég Management
 
-### Backend Dev 1: Workflow Finomhangolás + Export (1.5 nap)
+### DONE: Backend Dev 1: Workflow Finomhangolás + Export (1.5 nap)
 ```csharp
 □ Workflow testing & bugfix
 □ Document status-based filtering:
