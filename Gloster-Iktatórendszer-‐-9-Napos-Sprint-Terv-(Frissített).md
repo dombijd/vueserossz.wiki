@@ -82,9 +82,6 @@
   PUT /api/suppliers/{id}
   GET /api/suppliers/search?q={query} (autocomplete)
   - Validation: TaxNumber unique
-□ Permission middleware setup:
-  - Role-based (Admin, User, Approver, Accountant)
-  - Document-level permission check
 □ CORS + API verziókezelés setup
 ```
 
@@ -406,7 +403,7 @@
 □ Permission checks minden export API-n
 ```
 
-### Backend Dev 2: Advanced Search + Admin APIs (1.5 nap)
+### DONE: Backend Dev 2: Advanced Search + Admin APIs (1.5 nap)
 ```csharp
 □ Advanced Search API:
   GET /api/documents/search
@@ -438,10 +435,6 @@
   DELETE /api/admin/users/{id} (soft delete)
   - Role assignment
   - Company assignment (user-company mapping table)
-□ Seed data bővítés (demo céljára):
-  - 5-6 user (különböző szerepkörökkel)
-  - 10-15 supplier
-  - 20-30 document (különböző státuszok)
 ```
 
 ### Frontend Dev: Workflow UI + Keresés (1.5 nap)
