@@ -85,7 +85,7 @@
 □ CORS + API verziókezelés setup
 ```
 
-### Frontend Dev: Alapinfrastruktúra (2 nap)
+### DONE: Frontend Dev: Alapinfrastruktúra (2 nap)
 ```javascript
 □ Vue 3 + Vite + TypeScript projekt inicializálás
 □ Tailwind CSS vagy Vuetify 3 telepítés
@@ -199,18 +199,17 @@
     - "Összes megtekintése" link → /documents
   - "Új dokumentum iktatása" gomb → /documents/upload
   - Statisztikák (opcionális): Vázlat/Jóváhagyásra vár/Kész count
-□ Dokumentum feltöltés oldal (/documents/upload):
+□ DONE: Dokumentum feltöltés oldal (/documents/upload):
   - Cég választó (dropdown) - ha több cég van
   - Dokumentumtípus választó (dropdown): Számla, TIG, Szerződés, Egyéb
   - File upload component:
     - Drag & drop
-    - Multi-file support
     - File type validation (PDF only)
     - Progress bar per file
   - "Feltöltés" gomb → API: POST /api/documents/upload
   - Success: Toast notification + redirect /documents
   - Error handling: display errors
-□ Aktuális Ügyeim lista oldal (/documents):
+□ DONE: Aktuális Ügyeim lista oldal (/documents):
   - API: GET /api/documents/my-tasks
   - Táblázat:
     Checkbox | Iktatószám | Szállító | Számlaszám | Státusz | Létrehozva | Műveletek
