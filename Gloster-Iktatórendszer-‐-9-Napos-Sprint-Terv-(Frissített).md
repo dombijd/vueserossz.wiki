@@ -292,7 +292,7 @@
   - Validation errors from BC
 ```
 
-### Frontend Dev: Számla Karton + PDF Viewer (1.5 nap)
+### NEED TESTING: Frontend Dev: Számla Karton + PDF Viewer (1.5 nap)
 ```javascript
 □ Számla karton oldal (/documents/:id):
   Layout: 2 oszlopos grid
