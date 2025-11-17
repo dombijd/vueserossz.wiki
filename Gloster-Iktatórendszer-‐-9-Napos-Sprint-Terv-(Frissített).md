@@ -189,7 +189,7 @@
   - Failed esetén Status: "DataxoFailed"
 ```
 
-### Frontend Dev: Feltöltés + Lista (1.5 nap)
+### DONE: Frontend Dev: Feltöltés + Lista (1.5 nap)
 ```javascript
 □ Dashboard oldal:
   - "Aktuális Ügyeim" widget:
@@ -199,7 +199,7 @@
     - "Összes megtekintése" link → /documents
   - "Új dokumentum iktatása" gomb → /documents/upload
   - Statisztikák (opcionális): Vázlat/Jóváhagyásra vár/Kész count
-□ DONE: Dokumentum feltöltés oldal (/documents/upload):
+□ Dokumentum feltöltés oldal (/documents/upload):
   - Cég választó (dropdown) - ha több cég van
   - Dokumentumtípus választó (dropdown): Számla, TIG, Szerződés, Egyéb
   - File upload component:
@@ -209,7 +209,7 @@
   - "Feltöltés" gomb → API: POST /api/documents/upload
   - Success: Toast notification + redirect /documents
   - Error handling: display errors
-□ DONE: Aktuális Ügyeim lista oldal (/documents):
+□ Aktuális Ügyeim lista oldal (/documents):
   - API: GET /api/documents/my-tasks
   - Táblázat:
     Checkbox | Iktatószám | Szállító | Számlaszám | Státusz | Létrehozva | Műveletek
