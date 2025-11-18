@@ -292,7 +292,7 @@
   - Validation errors from BC
 ```
 
-### NEED TESTING: Frontend Dev: Számla Karton + PDF Viewer (1.5 nap)
+### DONE: Frontend Dev: Számla Karton + PDF Viewer (1.5 nap)
 ```javascript
 □ Számla karton oldal (/documents/:id):
   Layout: 2 oszlopos grid
@@ -436,7 +436,7 @@
   - Company assignment (user-company mapping table)
 ```
 
-### Frontend Dev: Workflow UI + Keresés (1.5 nap)
+### DONE: Frontend Dev: Workflow UI + Keresés (1.5 nap)
 ```javascript
 □ Workflow gombok finomhangolás:
   - Conditional rendering (status-based)
